@@ -1,0 +1,15 @@
+.ipynb_checkpoints
+*.pyc
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+dist/
+*.tsbuildinfo
+platform/cache/
+hackkumbh-2026-participant-handbook-11-13.pdf
+data/experiments/bloom_rbd_escape/escape_data_20220109.csv
+data/gisaid/pango_modes.csv
+data/gisaid/summary_matrix.csv
+notebooks 
+
