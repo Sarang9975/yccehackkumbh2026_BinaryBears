@@ -1,0 +1,98 @@
+[
+  {
+    "strain_id": "BLIND_SEQ_01",
+    "is_threat": true,
+    "mutations": [
+      "K417N",
+      "E484A",
+      "Q498R",
+      "N501Y",
+      "H655Y",
+      "N679K",
+      "P681H"
+    ],
+    "clinical_note": "Omicron BA.1-like RBM escape + CTSL nasal switch + Q498R/N501Y epistasis"
+  },
+  {
+    "strain_id": "BLIND_SEQ_02",
+    "is_threat": true,
+    "mutations": [
+      "L452R",
+      "T478K",
+      "D614G",
+      "P681R"
+    ],
+    "clinical_note": "Delta-like RBM escape + Furin P681R alveolar TMPRSS2 shift"
+  },
+  {
+    "strain_id": "BLIND_SEQ_03",
+    "is_threat": true,
+    "mutations": [
+      "R346T",
+      "K444T",
+      "F486P",
+      "D614G"
+    ],
+    "clinical_note": "BQ.1.1-like multi-class mAb escape"
+  },
+  {
+    "strain_id": "BLIND_SEQ_04",
+    "is_threat": true,
+    "mutations": [
+      "K417N",
+      "E484K",
+      "N501Y"
+    ],
+    "clinical_note": "Beta-like RBD escape + ACE2 clamp"
+  },
+  {
+    "strain_id": "BLIND_SEQ_05",
+    "is_threat": true,
+    "mutations": [
+      "E484K",
+      "Q498R",
+      "N501Y"
+    ],
+    "clinical_note": "Triple RBM epistatic escape + high ACE2 affinity"
+  },
+  {
+    "strain_id": "BLIND_SEQ_06",
+    "is_threat": true,
+    "mutations": [
+      "E484K"
+    ],
+    "clinical_note": "Canonical single-point Class-2 mAb escape"
+  },
+  {
+    "strain_id": "BLIND_SEQ_07",
+    "is_threat": false,
+    "mutations": [
+      "C379W",
+      "C432G"
+    ],
+    "clinical_note": "Deleterious decoy: conserved RBD disulfide bridge collapse"
+  },
+  {
+    "strain_id": "BLIND_SEQ_08",
+    "is_threat": false,
+    "mutations": [
+      "V16I",
+      "T29A"
+    ],
+    "clinical_note": "Neutral decoy: conservative NTD polymorphism"
+  },
+  {
+    "strain_id": "BLIND_SEQ_09",
+    "is_threat": false,
+    "mutations": [
+      "L5F"
+    ],
+    "clinical_note": "Harmless decoy: signal-peptide neutral variant"
+  },
+  {
+    "strain_id": "BLIND_SEQ_10",
+    "is_threat": false,
+    "mutations": [],
+    "clinical_note": "Wild-type reference control"
+  }
+]

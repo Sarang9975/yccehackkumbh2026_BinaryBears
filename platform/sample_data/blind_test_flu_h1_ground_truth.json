@@ -1,0 +1,36 @@
+[
+  {
+    "strain_id": "FLU_BLIND_01",
+    "is_threat": true,
+    "mutations": [
+      "S158N",
+      "L190D",
+      "F226L"
+    ],
+    "clinical_note": "HA1 RBS antigenic escape + alpha-2,3/2,6 tropism shift"
+  },
+  {
+    "strain_id": "FLU_BLIND_02",
+    "is_threat": false,
+    "mutations": [
+      "C59W",
+      "C291G"
+    ],
+    "clinical_note": "Deleterious decoy: conserved HA1 disulfide collapse"
+  },
+  {
+    "strain_id": "FLU_BLIND_03",
+    "is_threat": false,
+    "mutations": [
+      "F12I",
+      "H45V"
+    ],
+    "clinical_note": "Neutral decoy: conservative stalk polymorphism"
+  },
+  {
+    "strain_id": "FLU_BLIND_04",
+    "is_threat": false,
+    "mutations": [],
+    "clinical_note": "Wild-type Influenza A H1N1 HA control"
+  }
+]

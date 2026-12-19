@@ -1,0 +1,51 @@
+[
+  {
+    "strain_id": "MTB_BLIND_01",
+    "is_threat": true,
+    "mutations": [
+      "S450L"
+    ],
+    "clinical_note": "WHO High-Confidence Rifampicin Resistance (64x MIC)"
+  },
+  {
+    "strain_id": "MTB_BLIND_02",
+    "is_threat": true,
+    "mutations": [
+      "H445Y"
+    ],
+    "clinical_note": "WHO High-Confidence RRDR Escape (32x MIC)"
+  },
+  {
+    "strain_id": "MTB_BLIND_03",
+    "is_threat": true,
+    "mutations": [
+      "D435V",
+      "I491F"
+    ],
+    "clinical_note": "Dual RRDR + Bridge-Helix Rifampicin Resistance"
+  },
+  {
+    "strain_id": "MTB_BLIND_04",
+    "is_threat": false,
+    "mutations": [
+      "G442W",
+      "R447P"
+    ],
+    "clinical_note": "Deleterious decoy: lethal RNA polymerase catalytic collapse"
+  },
+  {
+    "strain_id": "MTB_BLIND_05",
+    "is_threat": false,
+    "mutations": [
+      "S12T",
+      "L38I"
+    ],
+    "clinical_note": "Neutral decoy: benign N-terminal lineage SNP"
+  },
+  {
+    "strain_id": "MTB_BLIND_06",
+    "is_threat": false,
+    "mutations": [],
+    "clinical_note": "Pan-susceptible H37Rv Wild-Type control"
+  }
+]

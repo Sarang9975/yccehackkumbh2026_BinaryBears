@@ -1,0 +1,27 @@
+[
+  {
+    "strain_id": "HIV_BLIND_01",
+    "is_threat": true,
+    "mutations": [
+      "I306R",
+      "G322R",
+      "E368R"
+    ],
+    "clinical_note": "V3 loop CCR5->CXCR4 coreceptor neuroinvasion switch + CD4bs escape"
+  },
+  {
+    "strain_id": "HIV_BLIND_02",
+    "is_threat": false,
+    "mutations": [
+      "R15I",
+      "G40V"
+    ],
+    "clinical_note": "Neutral decoy: conservative signal/N-term variant"
+  },
+  {
+    "strain_id": "HIV_BLIND_03",
+    "is_threat": false,
+    "mutations": [],
+    "clinical_note": "Wild-type HIV-1 BG505 Env control"
+  }
+]
